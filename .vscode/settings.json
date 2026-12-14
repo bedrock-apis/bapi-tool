@@ -1,0 +1,15 @@
+{
+   "window.border": "#35B6A4",
+   "explorer.fileNesting.enabled": true,
+   "explorer.fileNesting.patterns": { ".gitignore": ".git*, .edit*, .env*", "*.ts": "${basename}.test.ts" },
+   "editor.formatOnSave": true,
+   "editor.formatOnSaveMode": "file",
+   "editor.defaultFormatter": "oxc.oxc-vscode",
+   "editor.insertSpaces": true,
+   "editor.tabSize": 3,
+   "[typescript]": { "editor.defaultFormatter": "oxc.oxc-vscode" },
+   "[json]": { "editor.defaultFormatter": "oxc.oxc-vscode" },
+   "[jsonc]": { "editor.defaultFormatter": "oxc.oxc-vscode" },
+   "files.eol": "\n",
+   "cSpell.words": ["BAPI"]
+}

@@ -1,7 +1,2 @@
 #!/usr/bin/env node
-
-
-//#region src/cli/index.ts
-console.log("hello");
-
-//#endregion
+import '../dist/main.js'
