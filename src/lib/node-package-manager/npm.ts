@@ -3,7 +3,7 @@ import { NodePackageManager } from './base';
 
 export class NPM extends NodePackageManager {
    public async init(): Promise<boolean> {
-      return (await ExecProcess.shell('npm init --yes').exitCode) == 0;
+      return (await ExecProcess.shell('npm init --yes').exitCode) === 0;
    }
    public exec(cli: string): ExecProcess {
       return ExecProcess.shell('npm exec --no -- ' + cli);

@@ -3,7 +3,7 @@ import { NodePackageManager } from './base';
 
 export class PNPM extends NodePackageManager {
    public async init(): Promise<boolean> {
-      return (await ExecProcess.shell('pnpm init --yes').exitCode) == 0;
+      return (await ExecProcess.shell('pnpm init --yes').exitCode) === 0;
    }
    public exec(cli: string): ExecProcess {
       return ExecProcess.shell('pnpm exec ' + cli);

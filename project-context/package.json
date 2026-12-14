@@ -1,24 +1,24 @@
 {
-  "name": "project-context",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "12.29.0",
-      "onFail": "download"
-    }
-  },
-  "packageManager": "pnpm@12.29.0",
-  "type": "module",
-  "devDependencies": {
-    "@bedrock-apis/bapi": "link:.."
-  }
+   "name": "project-context",
+   "version": "1.0.0",
+   "description": "",
+   "keywords": [],
+   "license": "ISC",
+   "author": "",
+   "type": "module",
+   "main": "index.js",
+   "scripts": {
+      "test": "echo \"Error: no test specified\" && exit 1"
+   },
+   "devDependencies": {
+      "@bedrock-apis/bapi": "link:.."
+   },
+   "devEngines": {
+      "packageManager": {
+         "name": "pnpm",
+         "version": "12.29.0",
+         "onFail": "download"
+      }
+   },
+   "packageManager": "pnpm@12.29.0"
 }

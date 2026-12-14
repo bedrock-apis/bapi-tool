@@ -23,8 +23,8 @@ export class ExecProcess {
          });
       });
       this.failed = this.exitCode.then(
-         _ => _ != 0,
-         _ => true
+         _ => _ !== 0,
+         () => true
       );
    }
    /**
@@ -43,7 +43,13 @@ export class ExecProcess {
             stdio: [null, 'pipe', 'pipe'],
          })
       );
-      const data = (await Array.fromAsync(process.process.stdout!.iterator()))
+
+      if (!process.process.stdout) {
+         await process.exitCode;
+         return [];
+      }
+
+      const data = (await Array.fromAsync(process.process.stdout.iterator()))
          .map(e => e.toString())
          .join('')
          .split(/\r\n|\n|\r/g)
